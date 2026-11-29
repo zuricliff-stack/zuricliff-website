@@ -24,8 +24,10 @@
 <a href="/makunduchi/">Location</a>
 <a href="/#seasons">Seasons</a>
 <a href="/getting-here/">Getting here</a>
+<a href="/story/">Our story</a>
 <a href="/#stay">Enquire</a>
 </nav>
+<button type="button" class="nav-toggle" id="navToggle" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
 </div></header>
 <main>
 <section class="wrap hero">
@@ -44,8 +46,17 @@
 </section>
 </main>
 <footer><div class="wrap">
-<a href="/">Home</a><a href="/villa/">Villa</a><a href="/makunduchi/">Location</a><a href="/#seasons">Seasons</a><a href="/getting-here/">Getting here</a>
+<a href="/">Home</a><a href="/villa/">Villa</a><a href="/makunduchi/">Location</a><a href="/#seasons">Seasons</a><a href="/getting-here/">Getting here</a><a href="/story/">Our story</a>
 <p style="margin-top:1.2rem">Zuri Cliff &middot; Makunduchi, South Zanzibar &middot; Adults only 18+</p>
 </div></footer>
+<script>
+/* Burger-Menue wie Startseite (v78: auch Impressum) */
+(function(){
+  var t=document.getElementById('navToggle'), n=document.querySelector('header.top nav.top-nav');
+  if(!t||!n) return;
+  t.addEventListener('click',function(){ var o=n.classList.toggle('open'); t.classList.toggle('open',o); t.setAttribute('aria-expanded',o?'true':'false'); document.body.style.overflow=o?'hidden':''; });
+  n.querySelectorAll('a').forEach(function(a){ a.addEventListener('click',function(){ n.classList.remove('open'); t.classList.remove('open'); t.setAttribute('aria-expanded','false'); document.body.style.overflow=''; }); });
+})();
+</script>
 </body>
 </html>
