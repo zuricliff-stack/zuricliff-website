@@ -122,7 +122,6 @@ var ZC_T = {"en":{"nStory":"Our story","fStory":"Our story","seoTitle": "Zuri Cl
     document.querySelectorAll(".lang-switch a").forEach(function(b){
       b.classList.toggle("active", b.getAttribute("data-lang") === l);
     });
-    setL(l);
   }
   var stored = getL();
   var nav = (navigator.language || "en").slice(0,2).toLowerCase();

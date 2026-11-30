@@ -168,7 +168,6 @@ var ZC_T = {"en":{"mStory":"Our story","mStory2":"Our story","m46":"Show map · 
     document.querySelectorAll(".lang-switch a").forEach(function(b){
       b.classList.toggle("active", b.getAttribute("data-lang") === l);
     });
-    setL(l);
   }
   var stored = getL();
   var nav = (navigator.language || "en").slice(0,2).toLowerCase();

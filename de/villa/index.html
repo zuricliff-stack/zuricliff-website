@@ -270,7 +270,6 @@ var ZC_T = {"en":{"navStory":"Our story","navStory2":"Our story","vAlt1":"Open l
     document.querySelectorAll(".lang-switch a").forEach(function(b){
       b.classList.toggle("active", b.getAttribute("data-lang") === l);
     });
-    setL(l);
   }
   var stored = getL();
   var nav = (navigator.language || "en").slice(0,2).toLowerCase();
