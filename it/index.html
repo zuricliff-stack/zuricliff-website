@@ -351,6 +351,12 @@
   .review-note { color: var(--text-mid); font-size: 0.85rem; max-width: 52ch; margin: 0 auto 1rem; }
   .review-link { display: inline-block; color: var(--gold-light); font-size: 0.8rem; letter-spacing: 0.08em; text-transform: uppercase; border-bottom: 1px solid rgba(184,148,63,0.35); text-decoration: none; }
   .review-link:hover { color: var(--gold); border-color: var(--gold); }
+  .review-item { display: grid; gap: 2rem; align-items: center; max-width: 60rem; margin: 0 auto; }
+  .review-item + .review-item { margin-top: 3.5rem; }
+  .review-item .review-stars-2 { margin-top: 0; }
+  .review-photo { margin: 0; }
+  .review-photo picture, .review-photo img { display: block; width: 100%; height: auto; border-radius: 4px; box-shadow: 0 18px 40px rgba(0,0,0,0.35); }
+  @media (min-width: 760px) { .review-item { grid-template-columns: 1fr 1fr; gap: 3.5rem; } .review-item:nth-child(even) .review-photo { order: 2; } }
   .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }
 
   .film-link { display: inline-flex; align-items: center; gap: 0.5rem; margin-top: 1.3rem; color: var(--gold-light); font-size: 0.8rem; letter-spacing: 0.08em; text-transform: uppercase; border-bottom: 1px solid rgba(184,148,63,0.35); cursor: pointer; background: none; border-top: none; border-left: none; border-right: none; padding: 0 0 2px; font-family: var(--body); }
@@ -738,18 +744,33 @@
 <section class="review-band" id="review">
   <div class="wrap reveal">
     <p class="eyebrow" data-i18n="reviewEyebrow">Le nostre prime recensioni</p>
-    <p class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only" data-i18n="reviewStarsLabel">5 stelle su 5</span></p>
-    <blockquote class="review-quote"><span data-i18n="reviewQuote">Era come tornare a casa. … Qui è tutto semplicemente perfetto: il calore dell’accoglienza, il servizio, l’atmosfera e l’amore per i dettagli.</span></blockquote>
-    <p class="review-note" data-i18n="reviewNote">Un ospite su Google, novembre 2026. Tradotto dal tedesco.</p>
-    <a class="review-link" href="https://maps.google.com/?cid=17119300150818694310" target="_blank" rel="noopener" data-i18n="reviewLink">Leggi la recensione su Google →</a>
-    <p class="review-stars review-stars-2"><span aria-hidden="true">★★★★★</span><span class="sr-only" data-i18n="reviewStarsLabel">5 stelle su 5</span></p>
-    <blockquote class="review-quote"><span data-i18n="reviewQuote2">Zuri Cliff è un luogo che ricorderò per tutta la vita. Il nostro soggiorno è stato pura magia!</span></blockquote>
-    <p class="review-note" data-i18n="reviewNote2">Un ospite su Airbnb, novembre 2026. Tradotto dall’inglese.</p>
-    <a class="review-link" href="https://www.airbnb.com/rooms/1734974342886855916#reviews" target="_blank" rel="noopener" data-i18n="reviewLink2">Leggi la recensione su Airbnb →</a>
-    <p class="review-stars review-stars-2"><span aria-hidden="true">★★★★★</span><span class="sr-only" data-i18n="reviewStarsLabel">5 out of 5 stars</span></p>
-    <blockquote class="review-quote"><span data-i18n="reviewQuote3">Zuri Cliff è un piccolo paradiso per tutti coloro che cercano la tranquillità e l’autentica Zanzibar. … Nuotare in mare la mattina, camminare per chilometri con la bassa marea verso mezzogiorno … semplicemente meraviglioso!</span></blockquote>
-    <p class="review-note" data-i18n="reviewNote3">Ospite, novembre 2026 · 5 stelle su Airbnb · Tradotto dal tedesco (estratto)</p>
-    <a class="review-link" href="https://www.airbnb.com/rooms/1734974342886855916#reviews" target="_blank" rel="noopener" data-i18n="reviewLink3">Leggi la recensione su Airbnb →</a>
+      <div class="review-item">
+        <figure class="review-photo"><picture><source type="image/webp" srcset="/img/zuri-cliff-guest-deck-tree-boats-zanzibar.webp"><img src="/img/zuri-cliff-guest-deck-tree-boats-zanzibar.jpg" alt="Deck in legno accanto a un albero, mare calmo e barche in lontananza" width="1400" height="1050" loading="lazy" decoding="async"></picture></figure>
+        <div class="review-text">
+  <p class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only" data-i18n="reviewStarsLabel">5 stelle su 5</span></p>
+      <blockquote class="review-quote"><span data-i18n="reviewQuote">Era come tornare a casa. … Qui è tutto semplicemente perfetto: il calore dell’accoglienza, il servizio, l’atmosfera e l’amore per i dettagli.</span></blockquote>
+      <p class="review-note" data-i18n="reviewNote">Un ospite su Google, novembre 2026. Tradotto dal tedesco.</p>
+      <a class="review-link" href="https://maps.google.com/?cid=17119300150818694310" target="_blank" rel="noopener" data-i18n="reviewLink">Leggi la recensione su Google →</a>
+        </div>
+      </div>
+      <div class="review-item">
+        <figure class="review-photo"><picture><source type="image/webp" srcset="/img/zuri-cliff-guest-night-deck-pool-zanzibar.webp"><img src="/img/zuri-cliff-guest-night-deck-pool-zanzibar.jpg" alt="La villa di notte: vela ombreggiante, terrazza della piscina illuminata e il mare oltre" width="1400" height="1050" loading="lazy" decoding="async"></picture></figure>
+        <div class="review-text">
+  <p class="review-stars review-stars-2"><span aria-hidden="true">★★★★★</span><span class="sr-only" data-i18n="reviewStarsLabel">5 stelle su 5</span></p>
+      <blockquote class="review-quote"><span data-i18n="reviewQuote2">Zuri Cliff è un luogo che ricorderò per tutta la vita. Il nostro soggiorno è stato pura magia!</span></blockquote>
+      <p class="review-note" data-i18n="reviewNote2">Un ospite su Airbnb, novembre 2026. Tradotto dall’inglese.</p>
+      <a class="review-link" href="https://www.airbnb.com/rooms/1734974342886855916#reviews" target="_blank" rel="noopener" data-i18n="reviewLink2">Leggi la recensione su Airbnb →</a>
+        </div>
+      </div>
+      <div class="review-item">
+        <figure class="review-photo"><picture><source type="image/webp" srcset="/img/zuri-cliff-guest-breakfast-ocean-zanzibar.webp"><img src="/img/zuri-cliff-guest-breakfast-ocean-zanzibar.jpg" alt="Colazione servita nel piatto con succo fresco, frutta e vista sul mare" width="1000" height="1333" loading="lazy" decoding="async"></picture></figure>
+        <div class="review-text">
+  <p class="review-stars review-stars-2"><span aria-hidden="true">★★★★★</span><span class="sr-only" data-i18n="reviewStarsLabel">5 out of 5 stars</span></p>
+      <blockquote class="review-quote"><span data-i18n="reviewQuote3">Zuri Cliff è un piccolo paradiso per tutti coloro che cercano la tranquillità e l’autentica Zanzibar. … Nuotare in mare la mattina, camminare per chilometri con la bassa marea verso mezzogiorno … semplicemente meraviglioso!</span></blockquote>
+      <p class="review-note" data-i18n="reviewNote3">Ospite, novembre 2026 · 5 stelle su Airbnb · Tradotto dal tedesco (estratto)</p>
+      <a class="review-link" href="https://www.airbnb.com/rooms/1734974342886855916#reviews" target="_blank" rel="noopener" data-i18n="reviewLink3">Leggi la recensione su Airbnb →</a>
+        </div>
+      </div>
   </div>
 </section>
 
