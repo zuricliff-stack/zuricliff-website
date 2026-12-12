@@ -60,7 +60,7 @@
     "https://www.tiktok.com/@zuricliff_zanzibar",
     "https://www.facebook.com/profile.php?id=61579418263403",
     "https://www.google.com/maps?cid=17119300150818694310",
-    "https://airbnb.ch/h/zuricliff",
+    "https://www.airbnb.com/rooms/1734974342886855916",
     "https://www.booking.com/hotel/tz/private-ocean-villa-infinity-pool-adults-only.en.html"
   ],
   "identifier": "Z0000294372",
@@ -741,6 +741,109 @@
   </div>
 </section>
 
+<section class="stay" id="stay">
+  <div class="wrap">
+    <div class="stay-head reveal">
+      <p class="eyebrow" data-i18n="stayEyebrow">Tarifas y Reservas</p>
+      <h2 id="seasons" data-i18n="stayTitle">Planifique según la temporada</h2>
+      <div class="stay-ota" id="ota">
+        <p data-i18n="otaLead">Compruebe sus fechas y reserve</p>
+        <a class="btn" href="https://www.airbnb.com/rooms/1734974342886855916" target="_blank" rel="noopener">Airbnb</a>
+        <a class="btn" id="otaBookingBtn" href="https://www.booking.com/hotel/tz/private-ocean-villa-infinity-pool-adults-only.es.html" target="_blank" rel="noopener">Booking.com</a>
+        <a class="btn" id="otaDirectBtn" href="https://letsbook.me/booking/zuricliff?checkin=2026-12-13&amp;checkout=2026-12-16&amp;adults=2&amp;children=0&amp;utm_source=zuricliff.com&amp;utm_medium=website&amp;utm_campaign=direct_booking&amp;utm_content=stay_button" target="_blank" rel="noopener" data-i18n="otaDirect">Reserve directamente</a>
+      </div>
+      <div class="season-grid">
+        <div class="season-row">
+          <strong data-i18n="seasonLow">Temporada baja</strong>
+          <span data-i18n="seasonLowMonths">noviembre &middot; 30 y 31 de marzo &middot; abril &middot; mayo</span>
+          <span class="season-stay"><em data-i18n="seasonStayLabel">Estancia mínima</em><span data-i18n="seasonLowStay">3 noches</span></span>
+        </div>
+        <div class="season-row">
+          <strong data-i18n="seasonMid">Temporada media</strong>
+          <span data-i18n="seasonMidMonths">del 1 al 19 de marzo &middot; Pascua, del 20 al 29 de marzo &middot; junio &middot; octubre</span>
+          <span class="season-stay"><em data-i18n="seasonStayLabel">Estancia mínima</em><span data-i18n="seasonMidStay">4 noches</span></span>
+        </div>
+        <div class="season-row">
+          <strong data-i18n="seasonHigh">Temporada alta</strong>
+          <span data-i18n="seasonHighDecMonths">Llegadas del 1 al 19 de diciembre de 2026</span>
+          <span class="season-stay"><em data-i18n="seasonStayLabel">Estancia mínima</em><span data-i18n="seasonHighDecStay">2 noches</span></span>
+        </div>
+        <div class="season-row">
+          <strong data-i18n="seasonHigh">High</strong>
+          <span data-i18n="seasonHighDec2Months">Llegadas del 20 al 26 de diciembre de 2026</span>
+          <span class="season-stay"><em data-i18n="seasonStayLabel">Estancia mínima</em><span data-i18n="seasonHighDec2Stay">3 noches</span></span>
+        </div>
+        <div class="season-row">
+          <strong data-i18n="seasonHigh">Temporada alta</strong>
+          <span data-i18n="seasonHighHolMonths">Llegadas del 27 de diciembre de 2026 al 5 de enero de 2027</span>
+          <span class="season-stay"><em data-i18n="seasonStayLabel">Estancia mínima</em><span data-i18n="seasonHighHolStay">4 noches</span></span>
+        </div>
+        <div class="season-row">
+          <strong data-i18n="seasonHigh">Temporada alta</strong>
+          <span data-i18n="seasonHighJanMonths">Llegadas del 6 al 31 de enero de 2027</span>
+          <span class="season-stay"><em data-i18n="seasonStayLabel">Estancia mínima</em><span data-i18n="seasonHighJanStay">3 noches</span></span>
+        </div>
+        <div class="season-row">
+          <strong data-i18n="seasonHigh">Temporada alta</strong>
+          <span data-i18n="seasonHighMonths">febrero &middot; julio &middot; agosto &middot; septiembre</span>
+          <span class="season-stay"><em data-i18n="seasonStayLabel">Estancia mínima</em><span data-i18n="seasonHighStay">4 noches</span></span>
+        </div>
+      </div>
+      <p class="stay-note" data-i18n="wholeVillaNote">Villa entera &middot; tarifas bajo petición &middot; el precio depende de las fechas &middot; consultar disponibilidad</p>
+    </div>
+
+    <div class="booking-panel reveal" id="enquire">
+      <div class="booking-widget-col">
+        <p class="direct-note" data-i18n="directBookText">Cada mensaje nos llega directamente a nosotros, que construimos la villa y la gestionamos. Un check-in anticipado, una petición especial para sus comidas, una pregunta sobre el trayecto desde el aeropuerto: lo resolvemos nosotros mismos, en persona.</p>
+        <p class="eyebrow" data-i18n="bookNowEyebrow">Enviar una solicitud</p>
+        <form class="booking-request-form" id="bookingRequestForm" name="booking-request" method="POST" data-netlify="true" netlify-honeypot="bot-field">
+          <input type="hidden" name="form-name" value="booking-request">
+          <p style="display:none;"><label>Don't fill this out: <input name="bot-field"></label></p>
+          <label for="brf-name" data-i18n="fName">Nombre</label>
+          <input type="text" id="brf-name" name="name" autocomplete="name">
+          <div class="brf-row">
+            <div><label for="brf-arrival" data-i18n="fArrival">Llegada</label>
+            <input type="date" id="brf-arrival" name="arrival" required></div>
+            <div><label for="brf-departure" data-i18n="fDeparture">Salida</label>
+            <input type="date" id="brf-departure" name="departure" required></div>
+          </div>
+          <div class="brf-row">
+            <div><label for="brf-guests" data-i18n="fGuests">Huéspedes</label>
+            <select id="brf-guests" name="guests"><option value="1">1</option><option value="2" selected>2</option><option value="3">3</option><option value="4">4</option></select></div>
+            <div><label for="brf-email" data-i18n="fEmail">Correo electrónico</label>
+            <input type="email" id="brf-email" name="email" required autocomplete="email" inputmode="email" spellcheck="false" autocapitalize="off"></div>
+          </div>
+          <label for="brf-message" data-i18n="fMessage">Mensaje</label>
+          <textarea id="brf-message" name="message" rows="3" autocomplete="off" data-i18n-placeholder="¿Hay algo que debamos saber?" placeholder="Anything we should know?"></textarea>
+          <button type="submit" class="btn solid" data-i18n="fSubmit">Enviar una solicitud</button>
+          <p class="stay-note brf-privacy" data-i18n="fPrivacy">Usamos sus datos únicamente para responder a esta consulta.</p>
+        </form>
+      </div>
+      <div class="booking-info-col">
+        <div class="stay-terms">
+          <div><strong data-i18n="termBreakfast">Desayuno</strong><span data-i18n="termBreakfastVal">Incluido cada mañana</span></div>
+          <div><strong data-i18n="termHousekeeping">Limpieza</strong><span data-i18n="termHousekeepingVal">Diaria, incluida. Sin cargo de limpieza</span></div>
+          <div><strong data-i18n="termLaundry">Lavandería</strong><span data-i18n="termLaundryVal">Bajo petición, sin coste adicional</span></div>
+          <div><strong data-i18n="termSound">Sonido</strong><span data-i18n="termSoundVal">Sonos en toda la villa</span></div>
+          <div><strong data-i18n="termCheckin">Check-in</strong><span data-i18n="termCheckinVal">14:00 &middot; Si llega o se marcha de noche, le abrimos la puerta.</span></div>
+          <div><strong data-i18n="termCheckout">Check-out</strong><span data-i18n="termCheckoutVal">12:00 &middot; Puede acordar una salida más tardía con su anfitriona si la villa está libre.</span></div>
+          <div><strong data-i18n="termPayment">Pago</strong><span data-i18n="termPaymentVal">Por adelantado a través de este sitio web, Airbnb o Booking.com. No se realizan pagos en la villa</span></div>
+        </div>
+        <p class="stay-rules"><strong data-i18n="termHouseRules">Normas de la casa</strong><span data-i18n="termHouseRulesVal">Solo adultos, a partir de 18 años: la piscina no está vallada y el borde del acantilado está abierto. No se permite fumar. Sin mascotas, sin fiestas. Pasadas las diez de la noche, la calma pertenece al océano.</span></p>
+        <p class="stay-note"><span data-i18n="cancelNote">Consulte nuestras</span> <a href="#" onclick="showLegal('cancellation'); return false;" data-i18n="cancelLink">Condiciones de cancelación</a> <span data-i18n="cancelNote2">para conocer los términos de reembolso.</span></p>
+        <p class="stay-note"><span data-i18n="airbnbNote">¿Prefiere reservar a través de Airbnb?</span> <a href="https://www.airbnb.com/rooms/1734974342886855916" target="_blank" rel="noopener" data-i18n="airbnbLink">Vea nuestro anuncio</a>.</p>
+        <p class="stay-note"><span data-i18n="bookingNote">¿Prefiere reservar a través de Booking.com?</span> <a id="bookingComLink" href="https://www.booking.com/hotel/tz/private-ocean-villa-infinity-pool-adults-only.es.html" target="_blank" rel="noopener" data-i18n="bookingLink">Vea nuestro anuncio</a>.</p>
+        <div class="booking-questions">
+          <p class="eyebrow" data-i18n="inquireEyebrow">Preguntas</p>
+          <p data-i18n="bookQuestionsText">¿Alguna pregunta antes de reservar? Escríbanos por WhatsApp o correo.</p>
+          <p><a href="https://wa.me/255671269639" target="_blank" rel="noopener">WhatsApp</a> &nbsp;·&nbsp; <a href="mailto:info@zuricliff.com">info@zuricliff.com</a></p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <p class="deep-link" style="text-align:center;margin:3rem auto 0;font-family:var(--body);letter-spacing:.14em;text-transform:uppercase;font-size:.72rem"><a href="#seasons" data-i18n="deepRates" style="color:var(--gold-light);text-decoration:none;border-bottom:1px solid var(--gold-light);padding-bottom:3px">Temporadas</a><span style="color:var(--text-mid);margin:0 .9rem">&middot;</span><a href="/es/getting-here/" data-i18n="deepGetting" style="color:var(--gold-light);text-decoration:none;border-bottom:1px solid var(--gold-light);padding-bottom:3px">Cómo llegar: vuelos, visado, el trayecto desde el aeropuerto</a></p>
+</section>
 <section class="review-band" id="review">
   <div class="wrap reveal">
     <p class="eyebrow" data-i18n="reviewEyebrow">Nuestras primeras reseñas</p>
@@ -922,109 +1025,7 @@
   <p class="deep-link" style="text-align:center;margin:3rem auto 0;font-family:var(--body);letter-spacing:.14em;text-transform:uppercase;font-size:.72rem"><a href="/es/makunduchi/" data-i18n="deepLocation" style="color:var(--gold-light);text-decoration:none;border-bottom:1px solid var(--gold-light);padding-bottom:3px">Makunduchi y la costa sur</a></p>
 </section>
 
-<section class="stay" id="stay">
-  <div class="wrap">
-    <div class="stay-head reveal">
-      <p class="eyebrow" data-i18n="stayEyebrow">Tarifas y Reservas</p>
-      <h2 id="seasons" data-i18n="stayTitle">Planifique según la temporada</h2>
-      <div class="stay-ota" id="ota">
-        <p data-i18n="otaLead">Compruebe sus fechas y reserve</p>
-        <a class="btn" href="https://airbnb.ch/h/zuricliff" target="_blank" rel="noopener">Airbnb</a>
-        <a class="btn" id="otaBookingBtn" href="https://www.booking.com/hotel/tz/private-ocean-villa-infinity-pool-adults-only.en.html" target="_blank" rel="noopener">Booking.com</a>
-        <a class="btn" id="otaDirectBtn" href="https://letsbook.me/booking/zuricliff?checkin=2026-12-13&amp;checkout=2026-12-16&amp;adults=2&amp;children=0&amp;utm_source=zuricliff.com&amp;utm_medium=website&amp;utm_campaign=direct_booking&amp;utm_content=stay_button" target="_blank" rel="noopener" data-i18n="otaDirect">Reserve directamente</a>
-      </div>
-      <div class="season-grid">
-        <div class="season-row">
-          <strong data-i18n="seasonLow">Temporada baja</strong>
-          <span data-i18n="seasonLowMonths">noviembre &middot; 30 y 31 de marzo &middot; abril &middot; mayo</span>
-          <span class="season-stay"><em data-i18n="seasonStayLabel">Estancia mínima</em><span data-i18n="seasonLowStay">3 noches</span></span>
-        </div>
-        <div class="season-row">
-          <strong data-i18n="seasonMid">Temporada media</strong>
-          <span data-i18n="seasonMidMonths">del 1 al 19 de marzo &middot; Pascua, del 20 al 29 de marzo &middot; junio &middot; octubre</span>
-          <span class="season-stay"><em data-i18n="seasonStayLabel">Estancia mínima</em><span data-i18n="seasonMidStay">4 noches</span></span>
-        </div>
-        <div class="season-row">
-          <strong data-i18n="seasonHigh">Temporada alta</strong>
-          <span data-i18n="seasonHighDecMonths">Llegadas del 1 al 19 de diciembre de 2026</span>
-          <span class="season-stay"><em data-i18n="seasonStayLabel">Estancia mínima</em><span data-i18n="seasonHighDecStay">2 noches</span></span>
-        </div>
-        <div class="season-row">
-          <strong data-i18n="seasonHigh">High</strong>
-          <span data-i18n="seasonHighDec2Months">Llegadas del 20 al 26 de diciembre de 2026</span>
-          <span class="season-stay"><em data-i18n="seasonStayLabel">Estancia mínima</em><span data-i18n="seasonHighDec2Stay">3 noches</span></span>
-        </div>
-        <div class="season-row">
-          <strong data-i18n="seasonHigh">Temporada alta</strong>
-          <span data-i18n="seasonHighHolMonths">Llegadas del 27 de diciembre de 2026 al 5 de enero de 2027</span>
-          <span class="season-stay"><em data-i18n="seasonStayLabel">Estancia mínima</em><span data-i18n="seasonHighHolStay">4 noches</span></span>
-        </div>
-        <div class="season-row">
-          <strong data-i18n="seasonHigh">Temporada alta</strong>
-          <span data-i18n="seasonHighJanMonths">Llegadas del 6 al 31 de enero de 2027</span>
-          <span class="season-stay"><em data-i18n="seasonStayLabel">Estancia mínima</em><span data-i18n="seasonHighJanStay">3 noches</span></span>
-        </div>
-        <div class="season-row">
-          <strong data-i18n="seasonHigh">Temporada alta</strong>
-          <span data-i18n="seasonHighMonths">febrero &middot; julio &middot; agosto &middot; septiembre</span>
-          <span class="season-stay"><em data-i18n="seasonStayLabel">Estancia mínima</em><span data-i18n="seasonHighStay">4 noches</span></span>
-        </div>
-      </div>
-      <p class="stay-note" data-i18n="wholeVillaNote">Villa entera &middot; tarifas bajo petición &middot; el precio depende de las fechas &middot; consultar disponibilidad</p>
-    </div>
 
-    <div class="booking-panel reveal" id="enquire">
-      <div class="booking-widget-col">
-        <p class="direct-note" data-i18n="directBookText">Cada mensaje nos llega directamente a nosotros, que construimos la villa y la gestionamos. Un check-in anticipado, una petición especial para sus comidas, una pregunta sobre el trayecto desde el aeropuerto: lo resolvemos nosotros mismos, en persona.</p>
-        <p class="eyebrow" data-i18n="bookNowEyebrow">Enviar una solicitud</p>
-        <form class="booking-request-form" id="bookingRequestForm" name="booking-request" method="POST" data-netlify="true" netlify-honeypot="bot-field">
-          <input type="hidden" name="form-name" value="booking-request">
-          <p style="display:none;"><label>Don't fill this out: <input name="bot-field"></label></p>
-          <label for="brf-name" data-i18n="fName">Nombre</label>
-          <input type="text" id="brf-name" name="name" autocomplete="name">
-          <div class="brf-row">
-            <div><label for="brf-arrival" data-i18n="fArrival">Llegada</label>
-            <input type="date" id="brf-arrival" name="arrival" required></div>
-            <div><label for="brf-departure" data-i18n="fDeparture">Salida</label>
-            <input type="date" id="brf-departure" name="departure" required></div>
-          </div>
-          <div class="brf-row">
-            <div><label for="brf-guests" data-i18n="fGuests">Huéspedes</label>
-            <select id="brf-guests" name="guests"><option value="1">1</option><option value="2" selected>2</option><option value="3">3</option><option value="4">4</option></select></div>
-            <div><label for="brf-email" data-i18n="fEmail">Correo electrónico</label>
-            <input type="email" id="brf-email" name="email" required autocomplete="email" inputmode="email" spellcheck="false" autocapitalize="off"></div>
-          </div>
-          <label for="brf-message" data-i18n="fMessage">Mensaje</label>
-          <textarea id="brf-message" name="message" rows="3" autocomplete="off" data-i18n-placeholder="¿Hay algo que debamos saber?" placeholder="Anything we should know?"></textarea>
-          <button type="submit" class="btn solid" data-i18n="fSubmit">Enviar una solicitud</button>
-          <p class="stay-note brf-privacy" data-i18n="fPrivacy">Usamos sus datos únicamente para responder a esta consulta.</p>
-        </form>
-      </div>
-      <div class="booking-info-col">
-        <div class="stay-terms">
-          <div><strong data-i18n="termBreakfast">Desayuno</strong><span data-i18n="termBreakfastVal">Incluido cada mañana</span></div>
-          <div><strong data-i18n="termHousekeeping">Limpieza</strong><span data-i18n="termHousekeepingVal">Diaria, incluida. Sin cargo de limpieza</span></div>
-          <div><strong data-i18n="termLaundry">Lavandería</strong><span data-i18n="termLaundryVal">Bajo petición, sin coste adicional</span></div>
-          <div><strong data-i18n="termSound">Sonido</strong><span data-i18n="termSoundVal">Sonos en toda la villa</span></div>
-          <div><strong data-i18n="termCheckin">Check-in</strong><span data-i18n="termCheckinVal">14:00 &middot; Si llega o se marcha de noche, le abrimos la puerta.</span></div>
-          <div><strong data-i18n="termCheckout">Check-out</strong><span data-i18n="termCheckoutVal">12:00 &middot; Puede acordar una salida más tardía con su anfitriona si la villa está libre.</span></div>
-          <div><strong data-i18n="termPayment">Pago</strong><span data-i18n="termPaymentVal">Por adelantado a través de este sitio web, Airbnb o Booking.com. No se realizan pagos en la villa</span></div>
-        </div>
-        <p class="stay-rules"><strong data-i18n="termHouseRules">Normas de la casa</strong><span data-i18n="termHouseRulesVal">Solo adultos, a partir de 18 años: la piscina no está vallada y el borde del acantilado está abierto. No se permite fumar. Sin mascotas, sin fiestas. Pasadas las diez de la noche, la calma pertenece al océano.</span></p>
-        <p class="stay-note"><span data-i18n="cancelNote">Consulte nuestras</span> <a href="#" onclick="showLegal('cancellation'); return false;" data-i18n="cancelLink">Condiciones de cancelación</a> <span data-i18n="cancelNote2">para conocer los términos de reembolso.</span></p>
-        <p class="stay-note"><span data-i18n="airbnbNote">¿Prefiere reservar a través de Airbnb?</span> <a href="https://airbnb.ch/h/zuricliff" target="_blank" rel="noopener" data-i18n="airbnbLink">Vea nuestro anuncio</a>.</p>
-        <p class="stay-note"><span data-i18n="bookingNote">¿Prefiere reservar a través de Booking.com?</span> <a id="bookingComLink" href="https://www.booking.com/hotel/tz/private-ocean-villa-infinity-pool-adults-only.en.html" target="_blank" rel="noopener" data-i18n="bookingLink">Vea nuestro anuncio</a>.</p>
-        <div class="booking-questions">
-          <p class="eyebrow" data-i18n="inquireEyebrow">Preguntas</p>
-          <p data-i18n="bookQuestionsText">¿Alguna pregunta antes de reservar? Escríbanos por WhatsApp o correo.</p>
-          <p><a href="https://wa.me/255671269639" target="_blank" rel="noopener">WhatsApp</a> &nbsp;·&nbsp; <a href="mailto:info@zuricliff.com">info@zuricliff.com</a></p>
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <p class="deep-link" style="text-align:center;margin:3rem auto 0;font-family:var(--body);letter-spacing:.14em;text-transform:uppercase;font-size:.72rem"><a href="#seasons" data-i18n="deepRates" style="color:var(--gold-light);text-decoration:none;border-bottom:1px solid var(--gold-light);padding-bottom:3px">Temporadas</a><span style="color:var(--text-mid);margin:0 .9rem">&middot;</span><a href="/es/getting-here/" data-i18n="deepGetting" style="color:var(--gold-light);text-decoration:none;border-bottom:1px solid var(--gold-light);padding-bottom:3px">Cómo llegar: vuelos, visado, el trayecto desde el aeropuerto</a></p>
-</section>
 
 <section class="guide-section" id="guide">
   <div class="wrap">
@@ -1112,8 +1113,8 @@
       <div>
         <p class="col-title" data-i18n="footGroupBook">Reservar en</p>
         <ul class="foot-contact">
-          <li><a href="https://airbnb.ch/h/zuricliff" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke-width="1.5"><path d="M3 10.5L12 3l9 7.5M5 9.5V21h14V9.5"/></svg>Airbnb</a></li>
-          <li><a href="https://www.booking.com/hotel/tz/private-ocean-villa-infinity-pool-adults-only.en.html" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke-width="1.5"><path d="M4 19V6a1 1 0 011-1h4v14M4 19h16M9 8h4a2 2 0 012 2v0a2 2 0 01-2 2H9m4 0h1a2 2 0 012 2v0a2 2 0 01-2 2H9v-4"/></svg>Booking.com</a></li>
+          <li><a href="https://www.airbnb.com/rooms/1734974342886855916" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke-width="1.5"><path d="M3 10.5L12 3l9 7.5M5 9.5V21h14V9.5"/></svg>Airbnb</a></li>
+          <li><a href="https://www.booking.com/hotel/tz/private-ocean-villa-infinity-pool-adults-only.es.html" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke-width="1.5"><path d="M4 19V6a1 1 0 011-1h4v14M4 19h16M9 8h4a2 2 0 012 2v0a2 2 0 01-2 2H9m4 0h1a2 2 0 012 2v0a2 2 0 01-2 2H9v-4"/></svg>Booking.com</a></li>
         </ul>
       </div>
       <div>
@@ -2012,5 +2013,5 @@ document.querySelectorAll('.lang-switch a').forEach(function (a) {
   });
 });
 </script>
-<style>.zc-bar{position:fixed;left:0;right:0;bottom:0;z-index:2147482000;display:flex;gap:.6rem;justify-content:center;padding:.7rem .9rem calc(.7rem + env(safe-area-inset-bottom,0px));background:rgba(15,14,12,.96);border-top:1px solid rgba(184,148,63,.35);transform:translateY(110%);transition:transform .35s ease}.zc-bar.zc-on{transform:none}.zc-bar a{flex:1 1 0;max-width:200px;text-align:center;font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;text-decoration:none;padding:.8rem .6rem;border:1px solid rgba(184,148,63,.6);color:#e9dcc0;border-radius:2px;font-family:inherit}.zc-bar a.zc-gold{background:#b8943f;border-color:#b8943f;color:#0f0e0c}@media (min-width:721px){.zc-bar{padding:.8rem 2rem}}body{padding-bottom:calc(84px + env(safe-area-inset-bottom,0px))}</style><nav class="zc-bar" id="zcBar" aria-label="Buchen"><a class="zc-gold" href="https://www.airbnb.com/rooms/1734974342886855916" target="_blank" rel="noopener">Airbnb</a><a href="https://www.booking.com/hotel/tz/private-ocean-villa-infinity-pool-adults-only.es.html" target="_blank" rel="noopener" data-zc-ota="booking_com">Booking.com</a><a href="https://wa.me/255671269639" target="_blank" rel="noopener" data-zc-wa="1">WhatsApp</a></nav><script>(function(){var b=document.getElementById("zcBar");function on(){if(window.scrollY>0){b.classList.add("zc-on");window.removeEventListener("scroll",on);}}window.addEventListener("scroll",on,{passive:true});on();function ota(l){if(typeof gtag==="function")gtag("event","ota_click",{event_category:"outbound_booking",event_label:l});if(typeof fbq==="function")fbq("trackCustom","OTAClick",{content_name:l});}document.querySelectorAll('a[href*="1734974342886855916"]:not([href*="#reviews"])').forEach(function(a){a.addEventListener("click",function(){ota("airbnb");});});b.querySelector('[data-zc-ota="booking_com"]').addEventListener("click",function(){ota("booking_com");});b.querySelector('[data-zc-wa]').addEventListener("click",function(){if(typeof gtag==="function")gtag("event","whatsapp_click",{event_category:"engagement",event_label:"whatsapp",transport_type:"beacon"});if(typeof fbq==="function")fbq("track","Contact",{content_name:"whatsapp"});});})();</script></body>
+<style>.zc-bar{position:fixed;left:0;right:0;bottom:0;z-index:2147482000;display:flex;gap:.6rem;justify-content:center;padding:.7rem .9rem calc(.7rem + env(safe-area-inset-bottom,0px));background:rgba(15,14,12,.96);border-top:1px solid rgba(184,148,63,.35);transform:translateY(110%);transition:transform .35s ease}.zc-bar.zc-on{transform:none}.zc-bar a{flex:1 1 0;max-width:200px;text-align:center;font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;text-decoration:none;padding:.8rem .6rem;border:1px solid rgba(184,148,63,.6);color:#e9dcc0;border-radius:2px;font-family:inherit}.zc-bar a.zc-gold{background:#b8943f;border-color:#b8943f;color:#0f0e0c}@media (min-width:721px){.zc-bar{padding:.8rem 2rem}}body{padding-bottom:calc(84px + env(safe-area-inset-bottom,0px))}</style><nav class="zc-bar" id="zcBar" aria-label="Buchen"><a class="zc-gold" href="https://www.airbnb.com/rooms/1734974342886855916" target="_blank" rel="noopener">Airbnb</a><a href="https://www.booking.com/hotel/tz/private-ocean-villa-infinity-pool-adults-only.es.html" target="_blank" rel="noopener" data-zc-ota="booking_com">Booking.com</a><a href="https://wa.me/255671269639" target="_blank" rel="noopener" data-zc-wa="1">WhatsApp</a></nav><script>(function(){var b=document.getElementById("zcBar");function on(){if(window.scrollY>0){b.classList.add("zc-on");window.removeEventListener("scroll",on);}}window.addEventListener("scroll",on,{passive:true});on();function sync(){var c=document.querySelector(".zc-cb");var h=(c&&!c.hidden)?c.getBoundingClientRect().height:0;b.style.bottom=h+"px";}sync();setInterval(sync,400);function ota(l){if(typeof gtag==="function")gtag("event","ota_click",{event_category:"outbound_booking",event_label:l});if(typeof fbq==="function")fbq("trackCustom","OTAClick",{content_name:l});}document.querySelectorAll('a[href*="1734974342886855916"]:not([href*="#reviews"])').forEach(function(a){a.addEventListener("click",function(){ota("airbnb");});});b.querySelector('[data-zc-ota="booking_com"]').addEventListener("click",function(){ota("booking_com");});b.querySelector('[data-zc-wa]').addEventListener("click",function(){if(typeof gtag==="function")gtag("event","whatsapp_click",{event_category:"engagement",event_label:"whatsapp",transport_type:"beacon"});if(typeof fbq==="function")fbq("track","Contact",{content_name:"whatsapp"});});})();</script><style id="zc-mobile">@media (max-width:767px){.zc-bar{transform:none!important}section p,section li{font-size:17px!important;font-weight:400!important;line-height:1.6!important}.hero p.tag,.hero-review-quote{font-size:20px!important}.hero::before{background:linear-gradient(to top,rgba(15,14,12,0.97) 0%,rgba(15,14,12,0.84) 55%,rgba(15,14,12,0.7) 100%)!important}}</style></body>
 </html>
