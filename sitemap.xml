@@ -15,14 +15,9 @@
     <priority>1.0</priority>
 
     <image:image>
-      <image:loc>https://zuricliff.com/img/zuri-cliff-clifftop-timber-deck-aerial-zanzibar.jpg</image:loc>
+      <image:loc>https://zuricliff.com/img/zuri-cliff-villa-timber-deck-pool-aerial-zanzibar.jpg</image:loc>
       <image:caption>Aerial view of Zuri Cliff villa and timber deck over the ocean</image:caption>
       <image:title>Zuri Cliff: Aerial View, Timber Deck</image:title>
-    </image:image>
-    <image:image>
-      <image:loc>https://zuricliff.com/img/zuri-cliff-aerial-day-diagonal-timber-deck-ocean.jpg</image:loc>
-      <image:caption>Aerial daytime view of Zuri Cliff villa, timber deck and ocean</image:caption>
-      <image:title>Zuri Cliff: Aerial View by Day</image:title>
     </image:image>
     <image:image>
       <image:loc>https://zuricliff.com/img/zuri-cliff-infinity-pool-night-zanzibar.jpg</image:loc>
@@ -33,11 +28,6 @@
       <image:loc>https://zuricliff.com/img/zuri-cliff-private-ocean-villa-aerial-zanzibar.jpg</image:loc>
       <image:caption>Private ocean villa aerial view, Zanzibar</image:caption>
       <image:title>Zuri Cliff: Private Ocean Villa Aerial</image:title>
-    </image:image>
-    <image:image>
-      <image:loc>https://zuricliff.com/img/zuri-cliff-villa-entrance-ocean-view.jpg</image:loc>
-      <image:caption>Entrance hallway opening to ocean view at Zuri Cliff villa</image:caption>
-      <image:title>Zuri Cliff: Entrance</image:title>
     </image:image>
     <image:image>
       <image:loc>https://zuricliff.com/img/zuri-cliff-villa-living-lounge-ocean-view.jpg</image:loc>
