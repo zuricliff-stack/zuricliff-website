@@ -20,6 +20,11 @@
     i.src = '/img/pin/pin' + m[1] + '.webp';
     i.alt = (A[(document.documentElement.lang || 'en').slice(0, 2)] || A.en)[M[n - 1]] + ', Zuri Cliff';
   };
+  /* Reise-Pins: direkt zur Stelle, die der Pin verspricht */
+  var J = { pin22: 'coasts', pin23: 'nearby' }[q.get('utm_content')];
+  if (J && !location.hash && !q.has('zc')) addEventListener('load', function () {
+    var e = document.getElementById(J); if (e && scrollY < 50) e.scrollIntoView();
+  });
   if (!keep.length) return;
   document.addEventListener('click', function (e) {
     var a = e.target.closest && e.target.closest('a[href]'), u;
